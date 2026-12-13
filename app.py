@@ -1,7 +1,8 @@
+import os
 import sqlite3
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
-db = sqlite3.connect("app.db")
+db = sqlite3.connect(os.environ.get("DB_PATH", "app.db"))
 db.execute("CREATE TABLE IF NOT EXISTS visits (id INTEGER PRIMARY KEY)")
 
 class Handler(BaseHTTPRequestHandler):
