@@ -27,7 +27,7 @@ def record_visit(conn):
 
 
 def format_message(count):
-    return f"Visits: {count}\n"
+    return f"Count: {count}\n"
 
 
 class Handler(BaseHTTPRequestHandler):
