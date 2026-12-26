@@ -9,3 +9,4 @@ __pycache__
 
 terraform.tfvars
 ansible/inventory.ini
+tfplan
